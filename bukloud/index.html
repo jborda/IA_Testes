@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bukloud — Consultoria em Infraestrutura Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 18H20.83C20.43 15.7 18.42 14 16 14C14.56 14 13.27 14.58 12.32 15.52C11.55 14.59 10.37 14 9 14C6.79 14 5 15.79 5 18H4C2.9 18 2 18.9 2 20V22C2 23.1 2.9 24 4 24H22C23.1 24 24 23.1 24 22V20C24 18.9 23.1 18 22 18Z" fill="#3b82f6"/>
+          <path d="M9 12C10.66 12 12 10.66 12 9C12 7.34 10.66 6 9 6C7.34 6 6 7.34 6 9C6 10.66 7.34 12 9 12Z" fill="#06b6d4"/>
+          <path d="M16 12C18.21 12 20 10.21 20 8C20 5.79 18.21 4 16 4C13.79 4 12 5.79 12 8C12 10.21 13.79 12 16 12Z" fill="#06b6d4"/>
+        </svg>
+        <span>buk<strong>loud</strong></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn btn-primary nav-cta">Fale Conosco</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="container hero-content">
+      <div class="hero-badge">Parceiros AWS • Azure • GCP</div>
+      <h1>Infraestrutura cloud que <span class="gradient-text">escala com você</span></h1>
+      <p class="hero-sub">
+        A bukloud transforma a infraestrutura da sua empresa com estratégia, segurança e eficiência.
+        Do planejamento à operação, entregamos resultados reais na nuvem.
+      </p>
+      <div class="hero-actions">
+        <a href="#servicos" class="btn btn-primary">Conheça nossos serviços</a>
+        <a href="#contato" class="btn btn-outline">Fale com um especialista</a>
+      </div>
+      <div class="hero-logos">
+        <span>Tecnologias que dominamos:</span>
+        <div class="logo-row">
+          <!-- AWS -->
+          <svg height="28" viewBox="0 0 60 37" fill="none" xmlns="http://www.w3.org/2000/svg" title="AWS">
+            <path d="M17.06 14.37c0 .78.08 1.41.23 1.88.17.47.38.98.67 1.53.1.17.15.35.15.5 0 .22-.13.44-.41.66l-1.36.9c-.19.13-.38.19-.56.19-.22 0-.44-.11-.66-.32-.3-.32-.57-.67-.8-1.02-.23-.36-.46-.77-.71-1.26-1.78 2.1-4.02 3.15-6.71 3.15-1.92 0-3.44-.55-4.56-1.64-1.12-1.09-1.68-2.54-1.68-4.34 0-1.92.67-3.47 2.03-4.64 1.36-1.17 3.17-1.76 5.46-1.76.76 0 1.54.06 2.36.17.82.11 1.66.28 2.53.48v-1.6c0-1.66-.35-2.82-1.03-3.49-.7-.67-1.88-1-3.56-1-.76 0-1.55.09-2.36.29-.81.19-1.6.45-2.37.77-.35.17-.61.26-.76.3-.15.04-.26.06-.34.06-.3 0-.45-.22-.45-.67v-1.06c0-.35.04-.61.15-.76.11-.15.3-.3.58-.44.76-.39 1.68-.72 2.74-.98C7.47.14 8.58 0 9.74 0c2.47 0 4.28.56 5.44 1.69 1.15 1.13 1.73 2.84 1.73 5.14v6.77l-.85-.23zm-9.27 3.47c.73 0 1.49-.13 2.28-.4.79-.27 1.49-.76 2.08-1.44.35-.42.61-.88.75-1.4.14-.52.22-1.15.22-1.9v-.91c-.65-.17-1.34-.3-2.06-.4-.72-.1-1.41-.15-2.1-.15-1.5 0-2.6.3-3.33.91-.73.61-1.09 1.47-1.09 2.6 0 1.06.27 1.85.82 2.38.54.52 1.32.71 2.43.71zm17.93 2.42c-.39 0-.65-.06-.82-.2-.17-.13-.32-.43-.45-.84L20.57.82C20.44.41 20.38.17 20.38 0c0-.35.17-.54.52-.54h2.13c.41 0 .69.06.84.2.17.13.3.43.41.84l3.23 12.7 3-12.7c.09-.43.22-.71.39-.84.17-.13.46-.2.86-.2h1.74c.41 0 .69.06.87.2.17.13.32.43.39.84l3.04 12.86 3.34-12.86c.11-.43.26-.71.41-.84.17-.13.44-.2.84-.2h2.02c.35 0 .54.17.54.54 0 .11-.02.22-.04.35-.02.13-.07.3-.15.54l-4.35 14.4c-.13.43-.28.71-.45.84-.17.13-.44.2-.82.2h-1.87c-.41 0-.69-.06-.87-.2-.17-.15-.32-.43-.39-.87l-2.98-12.4-2.96 12.38c-.09.44-.22.72-.39.87-.17.15-.46.2-.87.2h-1.87zm23.24.48c-1.13 0-2.26-.13-3.36-.4-1.1-.27-1.96-.56-2.53-.9-.35-.2-.58-.42-.66-.62-.08-.2-.12-.41-.12-.61v-1.1c0-.45.17-.67.49-.67.13 0 .26.02.39.06.13.04.32.13.54.22.73.33 1.52.58 2.36.75.86.17 1.7.26 2.55.26 1.35 0 2.4-.24 3.12-.71.73-.47 1.1-1.15 1.1-2.03 0-.6-.19-1.1-.58-1.51-.39-.41-1.13-.78-2.19-1.12l-3.14-.97c-1.58-.5-2.75-1.24-3.47-2.21-.73-.96-1.1-2.02-1.1-3.17 0-.91.19-1.72.58-2.42.39-.69.91-1.3 1.58-1.79.66-.5 1.43-.87 2.3-1.12.87-.26 1.79-.38 2.75-.38.48 0 .98.02 1.46.09.5.06.95.15 1.4.24.43.11.84.22 1.23.35.39.13.7.26.93.39.32.19.54.39.67.6.13.19.19.45.19.77v1.02c0 .45-.17.69-.49.69-.17 0-.44-.08-.8-.24-1.2-.54-2.55-.82-4.04-.82-1.22 0-2.19.2-2.87.62-.69.41-1.04 1.04-1.04 1.92 0 .6.21 1.12.63 1.53.42.41 1.2.82 2.32 1.19l3.08.97c1.56.5 2.69 1.19 3.37 2.08.69.89 1.02 1.9 1.02 3.02 0 .93-.19 1.77-.56 2.51-.38.75-.91 1.4-1.6 1.94-.69.55-1.51.96-2.47 1.25-.99.3-2.04.45-3.17.45z" fill="#FF9900"/>
+          </svg>
+          <!-- Azure -->
+          <svg height="28" viewBox="0 0 59 47" fill="none" xmlns="http://www.w3.org/2000/svg" title="Azure">
+            <path d="M33.54 0L18.77 13.03 0 42.75h15.72L33.54 0z" fill="#0072C6"/>
+            <path d="M36.65 4.05L26.19 33.87l20.92 9.01L59 47H21.46l15.19-42.95z" fill="#0072C6"/>
+          </svg>
+          <!-- GCP -->
+          <svg height="28" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" title="GCP">
+            <path d="M40.18 11.55H39.6l-7.6 7.6v.58c5.11.44 9.13 4.74 9.13 9.97 0 5.23-4.02 9.53-9.13 9.97v7.6H32c9.6 0 17.38-7.78 17.38-17.38S49.6 11.55 40 11.55h.18z" fill="#EA4335"/>
+            <path d="M23.82 39.13c-4.83-.93-8.5-5.2-8.5-10.33s3.67-9.4 8.5-10.33V11.1C14.58 12.07 7.62 19.39 7.62 28.4s6.96 16.33 16.2 17.3v-6.57z" fill="#4285F4"/>
+            <path d="M32 3.52l-8.18 8.19v.13c9.25.69 16.56 8.42 16.56 17.86 0 9.44-7.31 17.17-16.56 17.86v.13L32 55.55c13.26-1.2 23.62-12.35 23.62-25.95S45.26 4.72 32 3.52z" fill="#FBBC05"/>
+            <path d="M32 3.52C18.74 4.72 8.38 15.87 8.38 29.47S18.74 54.35 32 55.55V47.7C22.75 47.01 15.44 39.28 15.44 29.84c0-9.44 7.31-17.17 16.56-17.86V3.52z" fill="#34A853"/>
+          </svg>
+          <span class="logo-tag">Kubernetes</span>
+          <span class="logo-tag">Terraform</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M4 11l6 6 6-6" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">O que fazemos</span>
+        <h2>Soluções completas em cloud</h2>
+        <p>Da estratégia à execução, cobrimos todo o ciclo de vida da sua infraestrutura em nuvem.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 2L4 8v8c0 7.73 5.16 14.95 12 16.93C22.84 30.95 28 23.73 28 16V8L16 2z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round"/><path d="M12 16l2.67 2.67L20 13.33" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Migração para Cloud</h3>
+          <p>Planejamento e execução de migrações seguras para AWS, Azure e GCP com downtime mínimo e total controle de custos.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="10" height="10" rx="2" stroke="#3b82f6" stroke-width="2"/><rect x="18" y="4" width="10" height="10" rx="2" stroke="#3b82f6" stroke-width="2"/><rect x="4" y="18" width="10" height="10" rx="2" stroke="#3b82f6" stroke-width="2"/><rect x="18" y="18" width="10" height="10" rx="2" stroke="#3b82f6" stroke-width="2"/></svg>
+          </div>
+          <h3>Arquitetura de Infraestrutura</h3>
+          <p>Design de arquiteturas resilientes, escaláveis e de alta disponibilidade alinhadas às melhores práticas do mercado.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="#3b82f6" stroke-width="2"/><path d="M16 10v6l4 2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/><path d="M10 6l4-2 4 2M22 26l-4 2-4-2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>DevOps & CI/CD</h3>
+          <p>Implantação de pipelines automatizados, GitOps, containers e Kubernetes para acelerar o ciclo de entrega de software.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 3L4 8v8c0 7.73 5.16 14.95 12 16.93C22.84 30.95 28 23.73 28 16V8L16 3z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="16" r="4" stroke="#3b82f6" stroke-width="2"/></svg>
+          </div>
+          <h3>Segurança & Compliance</h3>
+          <p>Hardening, gestão de identidade, criptografia e conformidade com LGPD, ISO 27001, SOC 2 e outros padrões regulatórios.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 26l6-8 6 4 8-12" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="26" r="2" fill="#3b82f6"/></svg>
+          </div>
+          <h3>FinOps — Redução de Custos</h3>
+          <p>Análise e otimização de gastos em cloud com governança financeira, rightsizing e estratégias de reserva e spot.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="16" rx="3" stroke="#3b82f6" stroke-width="2"/><path d="M10 14h12M10 18h8" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="8" r="4" fill="#06b6d4"/><path d="M24 8h4M26 6v4" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Managed Services & Suporte</h3>
+          <p>Monitoramento 24/7, gestão proativa, SLA garantido e equipe especializada como extensão do seu time de TI.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about" id="sobre">
+    <div class="container about-inner">
+      <div class="about-text">
+        <span class="section-tag">Quem somos</span>
+        <h2>Especialistas que falam a sua língua — e a da nuvem</h2>
+        <p>
+          A bukloud nasceu da convicção de que infraestrutura cloud bem feita é o alicerce do crescimento digital.
+          Somos engenheiros e arquitetos com experiência em projetos de todos os portes, de startups em fase de
+          tração a grandes corporações em transformação digital.
+        </p>
+        <p>
+          Nossa abordagem combina profundidade técnica com foco em negócio: entendemos seus objetivos antes de
+          recomendar qualquer solução. O resultado? Infraestrutura que performa, custa o justo e escala conforme você cresce.
+        </p>
+        <a href="#contato" class="btn btn-primary">Converse com a gente</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="120">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Clientes atendidos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="340">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projetos entregues</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="8">0</span>
+          <span class="stat-label">Anos de experiência</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="differentials" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Por que a bukloud</span>
+        <h2>O que nos diferencia</h2>
+        <p>Não somos apenas mais um parceiro de tecnologia. Somos o time que faz acontecer.</p>
+      </div>
+      <div class="diff-grid">
+
+        <div class="diff-card">
+          <div class="diff-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#06b6d4" stroke-width="2"/><path d="M14 20l4 4 8-8" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Expertise Técnica</h3>
+          <p>Certificações AWS, Azure e GCP. Profissionais seniores com profundo conhecimento em Kubernetes, Terraform, observabilidade e SRE.</p>
+        </div>
+
+        <div class="diff-card">
+          <div class="diff-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#06b6d4" stroke-width="2"/><path d="M20 12v8l5 3" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Agilidade na Entrega</h3>
+          <p>Metodologia ágil e squads dedicados garantem sprints rápidos, comunicação transparente e entregas no prazo.</p>
+        </div>
+
+        <div class="diff-card">
+          <div class="diff-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#06b6d4" stroke-width="2"/><path d="M14 26c0-3.31 2.69-6 6-6s6 2.69 6 6M20 20a4 4 0 100-8 4 4 0 000 8z" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Parceria de Longo Prazo</h3>
+          <p>Não entregamos projetos e sumimos. Somos parceiros estratégicos que evoluem junto com a maturidade da sua infraestrutura.</p>
+        </div>
+
+        <div class="diff-card">
+          <div class="diff-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#06b6d4" stroke-width="2"/><path d="M13 27l5-10 4 6 3-4 4 8" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Resultados Comprovados</h3>
+          <p>Cases reais de redução de custos em até 40%, aumento de disponibilidade para 99.99% e aceleração no time-to-market.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <span class="section-tag">Fale conosco</span>
+        <h2>Pronto para levar sua infraestrutura ao próximo nível?</h2>
+        <p>Conte-nos sobre o seu desafio. Nossa equipe retorna em até 24 horas com uma análise inicial sem compromisso.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2.5 4.5h15a1 1 0 011 1v9a1 1 0 01-1 1h-15a1 1 0 01-1-1v-9a1 1 0 011-1z" stroke="#06b6d4" stroke-width="1.5"/><path d="M2.5 4.5l7.5 6.5 7.5-6.5" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>contato@bukloud.com.br</span>
+          </div>
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 2h3l1.5 4L7 7.5c1.12 2.12 2.88 3.88 5 5L13.5 11l4 1.5V16c0 1.1-.9 2-2 2C6.27 18 2 13.73 2 8.5 2 5.46 2.9 2 4 2z" stroke="#06b6d4" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>+55 (11) 91234-5678</span>
+          </div>
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2a6 6 0 016 6c0 4-6 10-6 10S4 12 4 8a6 6 0 016-6z" stroke="#06b6d4" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="#06b6d4" stroke-width="1.5"/></svg>
+            <span>São Paulo, SP — Brasil</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="company">Empresa</label>
+          <input type="text" id="company" name="company" placeholder="Nome da sua empresa" />
+        </div>
+        <div class="form-group">
+          <label for="message">Como podemos ajudar?</label>
+          <textarea id="message" name="message" rows="5" placeholder="Descreva seu desafio ou projeto..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Enviar mensagem</button>
+        <p class="form-note" id="form-feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-light">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><path d="M22 18H20.83C20.43 15.7 18.42 14 16 14C14.56 14 13.27 14.58 12.32 15.52C11.55 14.59 10.37 14 9 14C6.79 14 5 15.79 5 18H4C2.9 18 2 18.9 2 20V22C2 23.1 2.9 24 4 24H22C23.1 24 24 23.1 24 22V20C24 18.9 23.1 18 22 18Z" fill="#3b82f6"/><path d="M9 12C10.66 12 12 10.66 12 9C12 7.34 10.66 6 9 6C7.34 6 6 7.34 6 9C6 10.66 7.34 12 9 12Z" fill="#06b6d4"/><path d="M16 12C18.21 12 20 10.21 20 8C20 5.79 18.21 4 16 4C13.79 4 12 5.79 12 8C12 10.21 13.79 12 16 12Z" fill="#06b6d4"/></svg>
+          <span>buk<strong>loud</strong></span>
+        </a>
+        <p>Consultoria especializada em infraestrutura cloud para empresas que querem crescer com segurança e eficiência.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Migração Cloud</a></li>
+          <li><a href="#servicos">Arquitetura</a></li>
+          <li><a href="#servicos">DevOps & CI/CD</a></li>
+          <li><a href="#servicos">Segurança</a></li>
+          <li><a href="#servicos">FinOps</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Redes Sociais</h4>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 bukloud. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
